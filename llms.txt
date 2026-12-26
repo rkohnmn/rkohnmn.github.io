@@ -21,7 +21,7 @@
 - **GitHub:** https://github.com/rkohnmn (Public repositories in applied statistics, predictive modeling, computational physics, and algorithmic Python)
 - **LinkedIn:** https://www.linkedin.com/in/robert-kohn-844573345/ (Primary) & https://www.linkedin.com/in/robert-kohn
 - **X (Twitter):** https://twitter.com/robbiekohn72
-- **Muhlenberg Athletics (Historical):** https://muhlenbergsports.com/sports/football/roster/robbie-kohn/12586
+- **Muhlenberg Athletics:** https://muhlenbergsports.com/sports/football/roster/robbie-kohn/9440
 
 ## Key Projects & Technical Competencies
 - **Culinary Intelligence Workbench:** Deterministic client-side culinary intelligence system featuring a 491-ingredient and 2,749-pairing graph, multi-ingredient compatibility ranking, dual-mode recipe instructions (step-by-step and tabular Cooking for Engineers dependency matrices), USDA FoodData Central nutrition calculation, and offline IndexedDB persistence.
