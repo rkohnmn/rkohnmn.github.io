@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Racc Analytics | Rainbow Six Siege coaching and analysis for Windows</title>
+<meta name="description" content="Racc Analytics is a Windows desktop app for Rainbow Six Siege teams, coaches, analysts and players. Currently in beta.">
+<meta name="theme-color" content="#0a0a0f">
+<link rel="canonical" href="https://rkohnmn.github.io/racc-analytics/">
+<style>
+:root{color-scheme:dark;--bg:#0a0a0f;--card:#14151e;--line:#262838;--text:#f3f6fc;--muted:#b4bac9;--red:#e51624}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+main,footer{max-width:960px;margin:0 auto;padding:0 24px}
+header{text-align:center;padding:64px 0 24px}
+h1{font-size:clamp(2.2rem,7vw,3.4rem);line-height:1.1;margin:16px 0 12px;letter-spacing:.01em}
+.lead{max-width:620px;margin:0 auto;color:var(--muted);font-size:1.15rem}
+.status{display:inline-block;margin-top:24px;padding:6px 14px;border:1px solid var(--red);border-radius:999px;font-size:.9rem}
+h2{font-size:.95rem;text-transform:uppercase;letter-spacing:.14em;border-left:3px solid var(--red);padding-left:10px;margin:48px 0 16px}
+ul{list-style:none;margin:0;padding:0;display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
+li{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:18px}
+h3{margin:0 0 6px;font-size:1.05rem}
+li p{margin:0;color:var(--muted);font-size:.94rem}
+.about p{max-width:680px;color:var(--muted)}
+a{color:var(--text)}
+footer{margin-top:64px;padding-top:24px;padding-bottom:48px;border-top:1px solid var(--line);color:var(--muted);font-size:.85rem}
+</style>
+</head>
+<body>
+<main>
+<header>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="96" height="96" aria-hidden="true" focusable="false">
+  <g id="stealth-chevron-emblem">
+    <g id="mask-facets" fill="#4a4e58">
+      <path id="mask-left" d="M 25.0 101.0 L 71.5 86.0 L 81.5 106.0 L 108.0 114.5 L 75.0 127.5 Z" />
+      <path id="mask-right" d="M 231.0 101.0 L 184.5 86.0 L 174.5 106.0 L 148.0 114.5 L 181.0 127.5 Z" />
+    </g>
+    <g id="primary-red" fill="#E51624">
+      <path id="crown-brow" fill-rule="evenodd" d="M 128.0 28.0 L 86.0 34.0 L 58.5 16.0 L 52.0 45.5 L 40.0 51.0 L 40.0 86.5 L 25.0 101.0 L 71.5 86.0 L 128.0 110.0 L 184.5 86.0 L 231.0 101.0 L 216.0 86.5 L 216.0 51.0 L 204.0 45.5 L 197.5 16.0 L 170.0 34.0 Z M 128.0 56.5 L 114.5 40.0 L 83.0 46.0 L 64.0 28.5 L 59.0 49.5 L 68.5 50.5 L 51.0 59.0 L 51.0 76.0 L 67.5 62.5 L 128.0 88.5 L 188.5 62.5 L 205.0 76.0 L 205.0 59.0 L 187.5 50.5 L 197.0 49.5 L 192.0 28.5 L 173.0 46.0 L 141.5 40.0 Z" />
+      <path id="lower-shield" d="M 21.0 108.5 L 33.0 129.0 L 42.5 132.5 C 50.2 187.1 84.4 212.3 128.0 240.0 C 171.6 212.3 205.8 187.1 213.5 132.5 L 223.0 129.0 L 235.0 108.5 L 181.5 136.0 L 176.5 145.0 L 201.5 136.5 C 189.8 189.4 154.8 203.5 128.0 226.5 C 101.2 203.5 66.2 189.4 54.5 136.5 L 79.5 145.0 L 74.5 136.0 Z" />
+      <path id="monogram-upper" d="M 128.0 125.0 L 109.5 154.0 L 98.0 134.5 L 84.0 134.5 L 102.0 165.5 L 89.5 185.5 L 98.5 194.0 L 128.0 148.5 L 136.0 160.0 L 143.0 148.5 Z" />
+      <path id="monogram-lower" d="M 172.0 134.5 L 158.0 134.5 L 128.0 185.5 L 120.0 172.5 L 112.5 184.0 L 128.0 209.5 L 147.0 177.5 L 157.5 194.0 L 166.5 185.5 L 154.0 165.5 Z" />
+    </g>
+  </g>
+</svg>
+<h1>Racc Analytics</h1>
+<p class="lead">A Windows desktop app for Rainbow Six Siege teams, coaches, analysts and players: match prep, review, player development and stream graphics in one place.</p>
+<p class="status">In beta. There is no public download yet.</p>
+</header>
+<section aria-labelledby="g0"><h2 id="g0">My team</h2><ul><li><h3>Strategy Editor</h3><p>Multi-floor, multi-phase strategy boards on map blueprints, with roster assignments, notes and PNG or PDF export.</p></li><li><h3>Statistics</h3><p>Team and player analytics from match spreadsheets and Siege replay files.</p></li><li><h3>VOD Review</h3><p>Round-by-round review with timestamps, using local video, YouTube or Twitch.</p></li><li><h3>Goal Tracker</h3><p>Coaching sessions, player ratings, and player and team goals.</p></li><li><h3>Tryout Evaluator</h3><p>Score trial players in five categories and compare candidates.</p></li></ul></section>
+<section aria-labelledby="g1"><h2 id="g1">Opposition</h2><ul><li><h3>Map Ban Analyzer</h3><p>Opponent veto profiles and draft simulation for best-of-1, 3 and 5.</p></li><li><h3>Blindside</h3><p>Opponent VOD review that reads round timers, scores, kill feed and operator picks from a recording.</p></li></ul></section>
+<section aria-labelledby="g2"><h2 id="g2">Individual</h2><ul><li><h3>Gauge</h3><p>Player lookups with an overview, operators, seasons and profile cards.</p></li><li><h3>Sightline</h3><p>Aim, positioning and movement analysis of your own footage, run on your PC.</p></li><li><h3>Callsign</h3><p>Map callout drills and quizzes on floor plans.</p></li><li><h3>Scouting Card</h3><p>A one-page summary of a player's strengths and points to work on.</p></li></ul></section>
+<section aria-labelledby="g3"><h2 id="g3">Broadcast</h2><ul><li><h3>Crest</h3><p>OBS overlays and game day graphics for streams and social posts.</p></li></ul></section>
+<section class="about" aria-labelledby="about">
+<h2 id="about">About the app</h2>
+<p>Racc Analytics runs on 64-bit Windows 10 and 11. Your work is saved on your own PC. Features such as player lookups, match imports and online video need an internet connection.</p>
+<p>Features and screens may change during the beta.</p>
+<p>Made by <a href="https://rkohnmn.github.io/">Robbie Kohn</a>. Questions: <a href="mailto:roberttkohn@gmail.com">roberttkohn@gmail.com</a></p>
+</section>
+</main>
+<footer>Rainbow Six Siege and related names and assets belong to Ubisoft Entertainment. Racc Analytics is an independent project and is not affiliated with or endorsed by Ubisoft.</footer>
+</body>
+</html>
